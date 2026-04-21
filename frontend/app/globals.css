@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background: #edf3f7;
+}
+
+body {
+  min-height: 100vh;
+  font-family: "Avenir Next", "SF Pro Display", "SF Pro SC", "PingFang SC", "Noto Sans SC", "Microsoft YaHei", sans-serif;
+  background:
+    radial-gradient(circle at top left, rgba(247, 231, 215, 0.92), transparent 34%),
+    radial-gradient(circle at top right, rgba(228, 238, 247, 0.94), transparent 36%),
+    linear-gradient(180deg, #f7f1e8 0%, #edf3f7 44%, #e8eff4 100%);
+  color: #0f172a;
+}
+
+::selection {
+  background: rgba(249, 115, 22, 0.18);
+  color: #9a3412;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  border: 2px solid transparent;
+  border-radius: 999px;
+  background: rgba(148, 163, 184, 0.42);
+  background-clip: padding-box;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(100, 116, 139, 0.55);
+  background-clip: padding-box;
+}
